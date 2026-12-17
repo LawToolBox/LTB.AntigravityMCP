@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lawtoolbox",
+  "displayName": "LawToolBox",
+  "description": "Court-rules deadlines, matters, calendars and reports for law firms in Microsoft 365. Calculate, extract and manage legal deadlines with LawToolBox.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "LawToolBox",
+    "url": "https://www.lawtoolbox.com"
+  },
+  "homepage": "https://www.lawtoolbox.com",
+  "repository": "https://github.com/LawToolBox/REPLACE-WITH-REPO-NAME",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "law-firm",
+    "deadlines",
+    "docketing",
+    "court-rules",
+    "matters",
+    "calendar",
+    "microsoft-365"
+  ],
+  "suggestedPrompts": [
+    "Who am I in LawToolBox?",
+    "List my open matters and show anything due in the next two weeks.",
+    "Extract the deadlines from this scheduling order and add them to the matter."
+  ]
+}
